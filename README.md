@@ -22,3 +22,4 @@ Search for bracketed text such as `[your role or specialty]` to find the main co
 
 - `index.html` — page content, responsive styling, and a small script for the current year
 - `README.md` — project notes and customization guidance
+by Vishwanath
